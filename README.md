@@ -1,6 +1,3 @@
-# Spectral-SCA3-IR-codes
-Captured and decoded IR remote-control signals for Spectral SCA3; previously unavailable.
-
 # Description
 
 Old hardware becomes unusable when support is unavailable/inaccessible. That's what to my SCA3 soundbar, when its remote died and it could no longer be turned on. The device itself was fine; but, because of a broken remote, it was practically out of order.
