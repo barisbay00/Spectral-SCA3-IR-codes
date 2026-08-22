@@ -9,7 +9,7 @@ I tried getting a replacement, but an original replacement was not listed on the
 
 I built an IR receiver/transmitter with using Arduino, fixed the original remote, and captured the IR signals. If you have an SCA3, you can control it by transmitting these IR codes using the provided code and an Arduino board hooked up to an IR transmitter. I am also adding the raw list.
 
-# Spectral-SCA3-IR-codes
+# IR codes
 
 **TurnOn/Off**
 Protocol=NEC Address=0xFB00, Command=0x1D, Raw-Data=0xE21DFB00, 32 bits, LSB first, Gap=3276750us, Duration=67200us
