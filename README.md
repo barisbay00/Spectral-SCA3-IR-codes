@@ -4,8 +4,6 @@ Old hardware becomes unusable when support is unavailable/inaccessible. That's w
 
 I tried getting a replacement, but an original replacement was not listed on the Canton website and a universal remote (Essense4) also did not work. So, I did what any sane person would do.
 
-I built an IR receiver/transmitter using Arduino, fixed the original remote, and captured the IR signals. If you have an SCA3, you can control it by transmitting these IR codes using the provided code and an Arduino board hooked up to an IR transmitter. I am also adding the raw list.
-
 # IR codes
 
 **TurnOn/Off**
