@@ -1,6 +1,3 @@
-
-# IR codes
-
 **TurnOn/Off**
 Protocol=NEC Address=0xFB00, Command=0x1D, Raw-Data=0xE21DFB00, 32 bits, LSB first, Gap=3276750us, Duration=67200us
 
